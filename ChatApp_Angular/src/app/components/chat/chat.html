@@ -1,0 +1,11 @@
+<app-chat-header (newChat)="onNewChat()"></app-chat-header>
+
+<app-chat-message-list 
+    [messages]="messages" 
+    [isLoading]="isLoading"
+    (suggestionClick)="onSendMessage($event)">
+</app-chat-message-list>
+
+<div class="chat-container page-width">
+    <app-chat-input (send)="onSendMessage($event)"></app-chat-input>
+</div>

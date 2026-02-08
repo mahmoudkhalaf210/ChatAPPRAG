@@ -1,0 +1,18 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.db
+*.pdb
+
+# Angular
+node_modules/
+.angular/
+dist/
+.vscode/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

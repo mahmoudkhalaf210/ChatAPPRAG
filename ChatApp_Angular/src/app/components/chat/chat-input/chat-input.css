@@ -1,0 +1,73 @@
+.input-container {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #e5e7eb; /* Softer border initially */
+    border-radius: 16px; /* More rounded */
+    padding: 1.25rem 1.5rem;
+    position: relative;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* Prominent shadow */
+    width: 100%;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.input-container:focus-within {
+    border-color: #4f46e5;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); /* Even larger shadow on focus */
+    transform: translateY(-1px);
+}
+
+textarea {
+    resize: none;
+    border: none;
+    outline: none;
+    flex-grow: 1;
+    font-family: inherit;
+    font-size: 1.1rem; /* Slightly larger text */
+    line-height: 1.5;
+    padding-right: 3rem; /* More space for the button */
+    background: transparent;
+    max-height: 200px;
+    overflow-y: auto;
+    color: #111827;
+}
+
+textarea::placeholder {
+    color: #9CA3AF;
+}
+
+.send-button {
+    background: #4f46e5; /* Make button solid color for visibility */
+    border: none;
+    cursor: pointer;
+    color: white; /* White icon on blue background */
+    padding: 0.5rem;
+    border-radius: 50%; /* Circular button */
+    position: absolute;
+    right: 1rem;
+    bottom: 1rem; /* Adjusted for new padding */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    width: 2.5rem; /* Fixed size */
+    height: 2.5rem;
+}
+
+.send-button:hover:not(:disabled) {
+    background-color: #4338ca; /* Darker blue on hover */
+    transform: scale(1.05);
+}
+
+.send-button:disabled {
+    background-color: #E5E7EB;
+    color: #9CA3AF;
+    cursor: not-allowed;
+}
+
+.send-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    transform: translate(1px, 1px); /* Optical centering */
+}
